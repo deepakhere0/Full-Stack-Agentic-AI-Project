@@ -20,6 +20,7 @@ langchain_huggingface      # optional for HuggingFace embeddings
 langgraph
 langgraph-supervisor
 langsmith
+langchain-groq
 langchain-ollama
 
 # Vector Stores / Embeddings
