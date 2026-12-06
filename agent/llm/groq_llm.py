@@ -12,7 +12,7 @@ def get_groq_llm():
         logger.info("Groq LLM invoked")
 
         model = ChatGroq(
-            model="llama3-8b-8192",
+            model="qwen/qwen3.8-27b",
             temperature=0
         )
 
